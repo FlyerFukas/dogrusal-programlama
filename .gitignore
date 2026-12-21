@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Notebook
+.ipynb_checkpoints/
+
+# Editör / IDE
+.vscode/
+.idea/
+*.swp
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+*.pdf
+*.pptx
+*.docx
+*.png
+*.jpg
+*.jpeg
+_hazir/
+# Depoya ait gerçek bir görsel gerekirse yalnız buraya konur:
+!dokuman/gorsel/*.png
+
+# Yerel çıktılar
+cikti/
+gecici/
+.pytest-gecici/
+*.xlsx

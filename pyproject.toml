@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dogrusal-programlama"
+version = "0.1.0"
+description = "Doğrusal programlama çekirdeği: HiGHS çözücü sarmalayıcı, duyarlılık analizi, dualite, kesin kesirli simpleks tabloları, grafik yöntem, oyun teorisi, Excel Çözücü şablonu. Türkçe, elle hesapla doğrulanmış."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE", "COMMERCIAL.md"]
+authors = [{ name = "Furkan Akduman" }]
+keywords = ["dogrusal-programlama", "optimizasyon", "simpleks", "duyarlilik", "dualite", "highs", "turkce"]
+classifiers = [
+    "Natural Language :: Turkish",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+# HiGHS, SciPy'ın içinde gelir (scipy.optimize.linprog / milp).
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1"]
+grafik = ["matplotlib>=3.7"]
+sembolik = ["sympy>=1.12"]
+# PuLP + CBC yalnız bağımsız kıyas testleri için (HiGHS'ten ayrı bir çözücü).
+test = ["pytest>=7.4", "pulp[cbc]>=2.7", "openpyxl>=3.1", "sympy>=1.12", "matplotlib>=3.7"]
+
+[project.scripts]
+dogrusalprog = "dogrusalprog.__main__:ana"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["testler"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+python_classes = ["Test*"]
+addopts = "-v --strict-markers --tb=short -p no:cacheprovider --basetemp=.pytest-gecici"
+markers = [
+    "ornek: kaynaktaki çözümlü örnekleri ve iddiaları doğrulayan testler",
+    "kiyas: HiGHS / PuLP-CBC ile bağımsız sayısal uyumu doğrulayan testler",
+]
