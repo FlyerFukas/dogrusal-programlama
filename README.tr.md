@@ -32,7 +32,7 @@ Her çözüm bir `Sonuc` döndürür (çıkarımsal deposuyla aynı sözleşme):
 ## Kurulum
 
 ```bash
-pip install "dogrusal-programlama @ git+https://github.com/FlyerFukas/dogrusal-programlama"
+pip install "git+https://github.com/FlyerFukas/linear-programming"
 ```
 
 Ek özellikler: `pip install -e ".[excel,grafik,sembolik]"`; testler için `pip install -e ".[test]"`.

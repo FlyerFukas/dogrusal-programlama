@@ -1,4 +1,4 @@
-# dogrusal-programlama
+# Linear Programming
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Feasible region for tables and chairs; the profit line stops at 80 tables and 30 chairs, profit 4,100" width="100%">
@@ -41,7 +41,7 @@ Best plan: 80 tables and 30 chairs, profit 4,100. Both carpentry and painting ar
 ## Try it
 
 ```bash
-pip install "dogrusal-programlama @ git+https://github.com/FlyerFukas/dogrusal-programlama"
+pip install "git+https://github.com/FlyerFukas/linear-programming"
 dogrusalprog model.txt --duyarlilik     # the same from the command line
 ```
 
@@ -58,7 +58,7 @@ dogrusalprog model.txt --duyarlilik     # the same from the command line
 
 207 automated checks. Every answer is compared with SciPy's HiGHS solver, and random models are also solved with PuLP and CBC. Worked examples are recomputed in exact fractions.
 
-Related: [zaman-serileri](https://github.com/FlyerFukas/zaman-serileri) to forecast the demand you are planning for.
+Related: [time-series-forecasting](https://github.com/FlyerFukas/time-series-forecasting) to forecast the demand you are planning for.
 
 ## Licence
 
