@@ -1,5 +1,9 @@
 # dogrusalprog: Doğrusal Programlama kütüphanesi
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="Masa ve sandalye üretimi için uygun bölge; kâr doğrusu 80 masa ve 30 sandalyede duruyor, kâr 4.100" width="100%">
+</p>
+
 [English](README.md)
 
 Kısıtlı kaynakla en iyi kararı (en büyük kâr, en küçük maliyet) bulmak için Türkçe adlı, yorumlu bir Python
